@@ -16,16 +16,16 @@ A Decision Support System (DSS) that integrates historical price data, technical
 - **Task 2 — Price Prediction:** XGBoost vs Linear Regression (technical only) vs Random Forest
 
 **Data Coverage Range:**
-| Asset | File | Start Date | End Date | Labels |
+| Asset | File | Start Date | End Date |
 |-------|------|-----------|----------|--------|
-| AAPL price (Yahoo Finance) | — | 2020-01-01 | 2026-05-10 | — |
-| Gold price (Yahoo Finance) | — | 2020-01-01 | 2026-05-10 | — |
-| AAPL news | apple_news_clean.xlsx | 2025-01-01 | 2026-05-10 | ✅ Yes |
-| Gold news | gold_news_clean.xlsx | 2025-12-01 | 2026-05-10 | ✅ Yes |
-| AAPL news | apple_cleaned_dataset.csv | 2020-01-01 | 2022-12-31 | ❌ No |
-| Gold news | gold_cleaned_dataset.csv | 2020-01-01 | 2022-12-31 | ❌ No |
-| AAPL news | apple_cleaned_dataset1.csv | 2023-01-01 | 2024-12-30 | ❌ No |
-| Gold news | gold_cleaned_dataset1.csv | 2023-01-02 | 2024-12-31 | ❌ No |
+| AAPL price (Yahoo Finance) | — | 2020-01-01 | 2026-05-10 
+| Gold price (Yahoo Finance) | — | 2020-01-01 | 2026-05-10 
+| AAPL news | apple_news_clean.xlsx | 2025-01-01 | 2026-05-10 
+| Gold news | gold_news_clean.xlsx | 2025-12-01 | 2026-05-10 
+| AAPL news | apple_cleaned_dataset.csv | 2020-01-01 | 2022-12-31 
+| Gold news | gold_cleaned_dataset.csv | 2020-01-01 | 2022-12-31 
+| AAPL news | apple_cleaned_dataset1.csv | 2023-01-01 | 2024-12-30 
+| Gold news | gold_cleaned_dataset1.csv | 2023-01-02 | 2024-12-31 
 
 ---
 
