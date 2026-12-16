@@ -40,7 +40,7 @@ Stock-Market-Analysis/
 ├── compile_data.py             # Downloads prices, computes indicators, generates data.js
 ├── stock_analysis.ipynb        # Main Colab notebook (all 8 sections)
 ├── stock website/
-│   └── stock_analysis.ipynb    # code of project
+│   └── stock_analysis.ipynb    # code of project version of the notebook
 ├── apple_news_clean.xlsx       # AAPL labeled news (2025-2026)
 ├── gold_news_clean.xlsx        # Gold labeled news (2025-2026)
 ├── apple_cleaned_dataset.csv   # AAPL historical news (2020-2022)
